@@ -7,6 +7,8 @@
 
 * I chose this topic because it is very straight forward in its goal and I remember how much of a pain it was for me to use the viewportal to log into another website just to get where I needed to go to access my VMs. I honestly went to the library or lab when I could and work from there instead of working from my room. 
 
-* I plan on doing some preliminary research on Apache Guacamole and figure out how it works before linking anything to it. Next when I get a working web page for Apache Guacamole, I plan on linking local VMs before going to linking VMs on cloud VM services.  
+* I plan on doing some preliminary research on Apache Guacamole and figure out how it works before linking anything to it. Next when I get a working web page for Apache Guacamole, I plan on linking local VMs before going to linking VMs on cloud VM services. 
+
+.. 
 
 **Cross-platform creation of VPN Peer-to-Peer and remote access for students**
