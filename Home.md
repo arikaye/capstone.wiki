@@ -13,6 +13,6 @@
 **Cross-platform creation of VPN Peer-to-Peer and remote access for students**
 * This project resolves around creating a GUI where a student can acquire a VPN configuration from a wireguard server regardless of what kind of computer they have. With the VPN configuration students can contact each other and remote into school computers with permission.
 
-*I like this topic because it resolve around creating essentially a universal VPN configuration. also something like this would be helpful given that a lot of students are remote.
+* I like this topic because it resolve around creating essentially a universal VPN configuration. also something like this would be helpful given that a lot of students are remote.
 
 * The project will probably require several computers/VMs (one to issue the VPN configuration and another to receive it) and their will probably be a form of administration control as factually can issue VPN configurations and allow peer-to-peer connections.Not sure how to actually start it.        
