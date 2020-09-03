@@ -7,4 +7,4 @@
 
 
 
-..**Cross-platform creation of VPN Peer-to-Peer and remote access for students**
+**Cross-platform creation of VPN Peer-to-Peer and remote access for students**
