@@ -1,6 +1,7 @@
 | | Citations |
 | -- | -- |
 | [1](references#1)|[February.25.2019, Apache Guacamole: How To Install and Configure](https://fortynorthsecurity.com/blog/apache-guacamole-how-to-install-and-configure/)| 
+|  |[BytePro, Apache Guacamole v1.1.0 Install Guide for CentOS 7](https://www.youtube.com/watch?v=pTqje8-9mlc)|
 |  |Will be useful for the initial setup of Apache Guacamole
 | [2](references#2)|[koromicha, March.2.2019, How to Enable RDP/SSH File Transfer Over Guacamole](https://kifarunix.com/how-to-enable-rdp-ssh-file-transfer-over-guacamole/)|
 |  |Will be useful for information for set up when trying to link Apache guacamole with Vmhosts. 
