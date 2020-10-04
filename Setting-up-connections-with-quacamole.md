@@ -4,4 +4,13 @@
 
 ## setting up a connection in Guacamole
 * go to setting -> connections -> new connection
-* input the appropriate data to connect to the computer.
+* input the appropriate data to connect to the VM.
+* press save
+
+## on the CentOS Vms
+* for Centos machines make sure sshd is running
+###### systemctl start sshd
+* open port 22 on the VM
+###### firewall-cmd --zone=public --add-port=22/tcp --permanent
+###### firewall-cmd reload
+
