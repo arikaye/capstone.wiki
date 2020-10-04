@@ -6,6 +6,7 @@
 * go to setting -> connections -> new connection
 * input the appropriate data to connect to the VM.
 * press save
+*note: not all fields need to be filled in, just the essentials to stablish the connection like IP, user, port, connection type, and password.
 
 ## on the CentOS Vms
 * for Centos machines make sure sshd is running
