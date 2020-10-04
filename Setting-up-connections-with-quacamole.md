@@ -14,3 +14,5 @@
 ###### firewall-cmd --zone=public --add-port=22/tcp --permanent
 ###### firewall-cmd reload
 
+## once that is all done
+* go back to the guacamole home page and click on your newly created connection to connect.
