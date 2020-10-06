@@ -7,6 +7,7 @@
 * input the appropriate data to connect to the VM.
 * press save
 *note: not all fields need to be filled in, just the essentials to stablish the connection like IP, user, port, connection type, and password.
+*note: in the Vms on my local computer, I used root to log in instead of the username tester1.
 
 ## on the CentOS Vms
 * for Centos machines make sure sshd is running
