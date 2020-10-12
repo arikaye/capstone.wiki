@@ -1,6 +1,6 @@
 ## Ari's Capstone Project
 
-# Possible Ideas
+# Possible Ideas (Chosen Apache Guacamole Project) 
 
 **Apache Guacamole Student Portal**
 * The idea is to use Apache Guacamole to link various cloud based VM hosts like vSphere/PowerCLI/VMNomi and have them all displayed in one location for students, providing easy access to all VMs. By incorporating Apache Guacamole, students would not need to use the Champlain viewportal as all the VMs would be accessible from a secure website and to get in they would just need to login using their cyber.local credentials. 
@@ -29,10 +29,10 @@
 
 [mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
 
-## resources
+### resources
 
 [work cited](https://github.com/arikaye/capstone/wiki/References)
 
-## refection notes
+### refection notes
 
 [refections](https://github.com/arikaye/capstone/wiki/reflection-notes)          
