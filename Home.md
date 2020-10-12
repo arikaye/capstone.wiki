@@ -15,4 +15,24 @@
 
 * I like this topic because it resolve around creating essentially a universal VPN configuration. also something like this would be helpful given that a lot of students are remote.
 
-* The project will probably require several computers/VMs (one to issue the VPN configuration and another to receive it) and their will probably be a form of administration control as factually can issue VPN configurations and allow peer-to-peer connections. Not sure how to actually begin working on this.        
+* The project will probably require several computers/VMs (one to issue the VPN configuration and another to receive it) and their will probably be a form of administration control as factually can issue VPN configurations and allow peer-to-peer connections. Not sure how to actually begin working on this. 
+
+
+
+## Guacamole
+
+[setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
+
+
+[establishing SSH connections with guacamole](https://github.com/arikaye/capstone/wiki/Setting-up-connections-with-quacamole)
+
+
+[mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
+
+## resources
+
+[work cited](https://github.com/arikaye/capstone/wiki/References)
+
+## refection notes
+
+[refections](https://github.com/arikaye/capstone/wiki/reflection-notes)          
