@@ -13,5 +13,8 @@
 * enter the right information (you don't need the username an password entered into the connection information. if you don't put it in you will be prompt for login when you connect.)
 * turn on Ignore Certificate.
 
+**Disconnecting**
+* to disconnect, simply go to where log out would be in the start menu and instead press disconnect.
+
 **benefits**
 * By using the guacamole RDP connection from the local machine, you have the ability to copy paste right into the VM through guacamole.
