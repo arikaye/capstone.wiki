@@ -24,7 +24,7 @@
 [setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
 
 
-[establishing SSH connections](https://github.com/arikaye/capstone/wiki/Setting-up-connections-with-quacamole)
+[establishing SSH connections](https://github.com/arikaye/capstone/wiki/Setting-up-SSH-connections-with-guacamole)
 
 [establishing RDP connections](https://github.com/arikaye/capstone/wiki/Setting-up-RDP-connections-with-guacamole)
 
