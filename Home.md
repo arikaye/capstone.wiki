@@ -24,10 +24,12 @@
 [setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
 
 
-[establishing SSH connections with guacamole](https://github.com/arikaye/capstone/wiki/Setting-up-connections-with-quacamole)
+[establishing SSH connections](https://github.com/arikaye/capstone/wiki/Setting-up-connections-with-quacamole)
 
+[establishing RDP connections](https://github.com/arikaye/capstone/wiki/Setting-up-RDP-connections-with-guacamole)
 
 [mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
+
 
 ### resources
 
