@@ -23,22 +23,29 @@
 ![image](https://user-images.githubusercontent.com/47860515/97016721-14ab4100-151b-11eb-8b9c-84878f68a2f0.png)
 
 **configuring Nginx**
-* create a sites available directory
-###### mdkir etc/nginx/sites-avaliable
+* create a directory for enabled and available sites
+###### mdkir etc/nginx/sites-available
+###### mdkir etc/nginx/sites-enabled
 
 * now create a file enabling ngnix to use ssl
-###### nano /etc/ngnix/sites-avaliable/ngnix-guacamole-ssl
+###### nano /etc/ngnix/sites-available/ngnix-guacamole-ssl
 
 * enter the following into the file
 __________________ 
 
  server {
+
 	listen 80;
+
 	server_name guacamole.example.com;
+
 	return 301 https://$host$request_uri;
  }
+
  server {
+
  	listen 443 ssl;
+
 	server_name guacamole.example.com;
 
 	root /var/www/html;
@@ -77,3 +84,12 @@ __________________
 
 }
 ________________
+
+* now create a Deffie-Hellman certificate to sercure key exchange
+###### openssl dhparam -dsaparam -out /etc/nginx/dhparam.pem 4096
+
+* now active the connection between guacamole and nginx
+###### ln -s /etc/nginx/sites-available/nginx-guacamole-ssl /etc/nginx/sites-enabled/
+
+* restart the nginx service
+###### systemctl restart nginx
