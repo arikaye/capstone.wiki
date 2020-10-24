@@ -9,4 +9,7 @@
 - apparently the guacamole gui is very case sensitive when it comes to data inputted to create the connection.
 
 ## new direction
-- After a meeting with Devin we decided that my capstone project will be about testing and experimenting to find the capabilities and limitations of Apache Guacamole. with this in mind, I am probably going to be creating a lot more vms, just hope my laptop can handle it, with 16gbs of ram I don't know. 
+- After a meeting with Devin we decided that my capstone project will be about testing and experimenting to find the capabilities and limitations of Apache Guacamole. with this in mind, I am probably going to be creating a lot more vms, just hope my laptop can handle it, with 16gbs of ram I don't know.
+
+## setting up nginx reverse proxy
+- I followed the guide for installing the nginx reverse proxxy, however while the installion went ok the connection between nginx and guacmole is not working. I am able to get to the website normaly but when i try to use :80 i get an error and :433 does not work.   
