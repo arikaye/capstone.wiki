@@ -7,5 +7,7 @@
 |  |Will be useful for information for set up when trying to link Apache guacamole with Vmhosts. 
 | [3](references#3)|[Byline, July.3.2020, Check Point Research finds Security Flaws in Apache,COs remote desktop gateway; Read Article Check Point researchers find security flaws in one of the world,COs most popular IT infrastructures for remote work. Through the vulnerabilities, threat actors could eavesdrop on remote sessions, record credentials used, and control computer...](https://go-gale-com.cobalt.champlain.edu/ps/i.do?p=STND&u=vol_b92c&id=GALE%7CA628418089&v=2.1&it=r&sid=ebsco)|
 |  |Might be useful for highlighting some of the potential security risk with Apache remote sessions.
-|[4](references#4)|
-| |
+|[4](references#4)|[koromicha, April.29.2019, Configure Guacamole SSL/TLS with Nginx Reverse Proxy](https://kifarunix.com/configure-guacamole-ssl-tls-with-nginx-reverse-proxy/)
+|  |[Kliment Andreev, December.28.2018, CentOS: Apache Guacamole – Remote Desktop Gateway](https://blog.andreev.it/?p=4239)
+|  | Used for setting up a reverse proxy
+|[5](references#5)|
