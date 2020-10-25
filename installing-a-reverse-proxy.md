@@ -97,3 +97,4 @@ ________________
 
 * reboot the VM.
 
+* once the reboot is done, in a web browser go to the website at https://(guacamole-ip/name)
