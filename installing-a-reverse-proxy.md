@@ -7,9 +7,11 @@
 ###### sudo systemctl start nginx
 ###### sudo systemctl enable nginx
 
-* add services to the firewall
+* add services and ports to the firewall
 ###### sudo firewall-cmd --permanent --zone=public --add-service=http 
 ###### sudo firewall-cmd --permanent --zone=public --add-service=https
+###### sudo firewall-cmd --permanent --zone=public --add-port=443/tcp
+###### sudo firewall-cmd --permanent --zone=public --add-port=80/tcp 
 ###### sudo firewall-cmd --reload
 
 **Self assigning a certificate**
@@ -23,14 +25,11 @@
 ![image](https://user-images.githubusercontent.com/47860515/97016721-14ab4100-151b-11eb-8b9c-84878f68a2f0.png)
 
 **configuring Nginx**
-* create a directory for enabled and available sites
-###### mdkir etc/nginx/sites-available
-###### mdkir etc/nginx/sites-enabled
 
-* now create a file enabling ngnix to use ssl
-###### nano /etc/ngnix/sites-available/ngnix-guacamole-ssl
+* now create a file in the conf.d directory enabling ngnix to forward the user to the quacamole URL. 
+###### nano /etc/ngnix/conf.d/quacamole.conf
 
-* enter the following into the file
+* enter the following into the file (guacamole.example.com will be the ip of the guacamole server.
 __________________ 
 
  server {
@@ -88,8 +87,13 @@ ________________
 * now create a Deffie-Hellman certificate to sercure key exchange
 ###### openssl dhparam -dsaparam -out /etc/nginx/dhparam.pem 4096
 
-* now active the connection between guacamole and nginx
-###### ln -s /etc/nginx/sites-available/nginx-guacamole-ssl /etc/nginx/sites-enabled/
-
 * restart the nginx service
 ###### systemctl restart nginx
+
+**changing selinux settings**
+
+* use the command and change SELINUX=enforcing to SELINUX=permissive otherwise you will get a 502 error
+###### nano /etc/selinux/config 
+
+* reboot the VM.
+
