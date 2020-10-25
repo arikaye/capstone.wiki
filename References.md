@@ -10,5 +10,5 @@
 |[4](references#4)|[koromicha, April.29.2019, Configure Guacamole SSL/TLS with Nginx Reverse Proxy](https://kifarunix.com/configure-guacamole-ssl-tls-with-nginx-reverse-proxy/)
 |  |[Kliment Andreev, December.28.2018, CentOS: Apache Guacamole – Remote Desktop Gateway](https://blog.andreev.it/?p=4239)
 |  | Used for setting up a reverse proxy
-|  | Note: the link for CentOS: Apache Guacamole – Remote Desktop Gateway dose not work and attempts to copy the link gose to a 502 error. googling the blog site is the only way to the site.
+|  | Note: the link for CentOS: Apache Guacamole – Remote Desktop Gateway dose not work and attempts to copy the link gose to a 502 error. googling the blog site is the only way to the site. [this search link might help](https://duckduckgo.com/?q=how+to+put+apache+quacamole+on+ports+80+and+443&t=chromentp&atb=v189-1&ia=web&iai=r1-1&page=1&adx=prdsdc&sexp=%7B%22relsexp%22%3A%22b%22%2C%22prodexp%22%3A%22b%22%2C%22prdsdexp%22%3A%22c%22%2C%22biaexp%22%3A%22b%22%2C%22direxp%22%3A%22b%22%7D)
 |[5](references#5)|
