@@ -21,7 +21,7 @@
 
 ## Guacamole
 
-### introduction resources
+### Introduction resources
 
 [abstract, problem and purpose](https://github.com/arikaye/capstone/wiki/Capstone-abstract-problem-and-purpose)
 
@@ -30,6 +30,7 @@
 [mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
 
 ### Setup guides
+
 [setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
 
 [establishing SSH connections](https://github.com/arikaye/capstone/wiki/Setting-up-SSH-connections-with-guacamole)
@@ -41,10 +42,10 @@
 [SSH connection to a windows server core](https://github.com/arikaye/capstone/wiki/SSH-connection-to-Windows-server-core)
 
 
-### resources
+### Resources
 
 [work cited](https://github.com/arikaye/capstone/wiki/References)
 
-### refection notes
+### Refection notes
 
 [refections](https://github.com/arikaye/capstone/wiki/reflection-notes)          
