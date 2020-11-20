@@ -2,9 +2,10 @@
 * Apache Guacamole is free open source software that allows remote connection to other computers and VMs. By integrating an Apache Guacamole web server in the Champlain network, IT students will have much easier time accessing their VMs from on and off campus. By using Apache Guacamole, students will be able to access their VMs without a VPN connection, meaning IT professors and champ support will get fewer request for aid in setting one up. Since Apache Guacamole is a website, students will not require a high performance computers to get to their VMs.
 
 
-
 ### Problem
+* Champlain IT students use a lot of virtual machines in their college carrier. They use VMs to learn and practice skills and techniques that can be used in the field of IT in the corporate world. However, VMs while useful - need a lot to be ran effectively and without issue. IT students would require a high performance computer to create VMs locally and to access VMs that are hosted in a VM provider cloud like vSphere. However not all students have the financial ability to purchase a computer capable of properly running VMs. Even if they have a high performance computer, they would still need a VPN to get into the Champlain network. Which can be a long process for those who are unfamiliar with how to set up a connection and requires contacting IT professors or champ support for help.         
 
 
 
 ### Purpose
+* The purpose of this capstone project is too simplify the process of accessing VMs and lessen the burden of requiring a high performance computer. Since Apache Guacamole is a website, students will not require a high performance computers to get to their VMs. With an Apache Guacamole website students will have a easier time accessing VMs as all they would need to do is log in to the Apache Guacamole website and select the VM they wish to connect too. This process will not require a VPN connection allowing students to focus on class material and allows for IT professors to devote more time to teaching class material. 
