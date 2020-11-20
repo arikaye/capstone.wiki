@@ -6,7 +6,7 @@
 
 [abstract, problem and purpose](https://github.com/arikaye/capstone/wiki/Capstone-abstract-problem-and-purpose)
 
-[background and history]()
+[background and history]
 
 [mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
 
