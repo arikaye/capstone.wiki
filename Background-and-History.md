@@ -6,11 +6,16 @@ Apache Guacamole is essentially a service that enables all of a user’s virtual
 
 **Virtual Machines Background**
  
-Virtual Machines are essentially another local computer environment running on one physical device. Virtual machines are used for a variety of ways, IT students use them for simulation and many companies use VMs to virtualize key roles and preform tasks in the company, making them more automated and making the company more efficient. Apache Guacamole is being hosted by a Linux CentOS VM. 
+Virtual Machines are essentially another computer environment running on a single device. Virtual machines are used for a variety of ways, IT students use them for simulations in their learning and many companies use VMs to virtualize key roles and preform tasks in the company, making them more automated and making the company more efficient. The purpose of a VM is to give the ability to run another computer environment without the need for additional computers. Without VMs we would be limited to one computer environment per computer hardware. Meaning you would need one computer for each and every environment on a network. with VMs we can have one machine host a variety of environments to make things much easier and more convenient. Apache Guacamole is being hosted by a Linux CentOS VM. 
 
 
 ### History
 
+**Virtual Machines history**
+
+
 
 #### Sources:
 - Stoltzfus, J, (2020). [What Can Virtual Machine Use Cases Tell Companies About Systems?](https://www.techopedia.com/what-can-virtual-machine-use-cases-tell-companies-about-systems/7/32562). Retrieved October 26, 2020
+
+- [Guacamole.incubator.apache.org](https://guacamole.incubator.apache.org/).(2020). Apache Guacamole™. Retrieved October 26, 2020, from 
