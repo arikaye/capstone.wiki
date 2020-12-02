@@ -16,6 +16,10 @@ Virtual Machines are essentially another computer environment running on a singl
 
 
 #### Sources:
-- Stoltzfus, J, (2020). [What Can Virtual Machine Use Cases Tell Companies About Systems?](https://www.techopedia.com/what-can-virtual-machine-use-cases-tell-companies-about-systems/7/32562). Retrieved October 26, 2020
+- Stoltzfus, J, (2020). [What Can Virtual Machine Use Cases Tell Companies About Systems?](https://www.techopedia.com/what-can-virtual-machine-use-cases-tell-companies-about-systems/7/32562). Retrieved November 26, 2020
 
-- [Guacamole.incubator.apache.org](https://guacamole.incubator.apache.org/).(2020). Apache Guacamole™. Retrieved October 26, 2020, from 
+- [Guacamole.incubator.apache.org](https://guacamole.incubator.apache.org/).(2020). Apache Guacamole™. Retrieved November 26, 2020
+
+- [history of virtual Machines](http://denninginstitute.com/itcore/virtualmachine/history.htm)
+
+
