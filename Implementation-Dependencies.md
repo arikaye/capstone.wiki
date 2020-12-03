@@ -1,1 +1,1 @@
-- Aside from Devin providing the VMs on vSphere, there are no any other dependencies. 
+|  |Aside from Devin providing the VMs on vSphere, there are no any other dependencies.| 
