@@ -10,6 +10,8 @@
 
 [mind map and outline](https://github.com/arikaye/capstone/wiki/Apache-guacamole-mindmap-and-outline)
 
+[Implementation Dependencies](https://github.com/arikaye/capstone/wiki/Implementation-Dependencies)
+
 ### Setup guides
 
 [setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
