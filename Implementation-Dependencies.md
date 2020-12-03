@@ -1,1 +1,1 @@
-- A place in Vcenter where I can move the VMs I have on my local machine to. 
+- Aside from Devin providing the VMs on vSphere, there are no any other dependencies. 
