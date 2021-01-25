@@ -31,4 +31,6 @@
 
 ### Refection notes
 
-[refections](https://github.com/arikaye/capstone/wiki/reflection-notes)          
+[Refections](https://github.com/arikaye/capstone/wiki/reflection-notes)
+
+[Second Semester Refections](https://github.com/arikaye/capstone/wiki/Second-Semester-Reflections)          
