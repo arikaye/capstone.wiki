@@ -8,7 +8,6 @@
 
 **once initial setup config is done**
 * best to give the VM a host name and to run updates
-* best not to do setup as root, but as a admin user.
 ###### hostnamectl set-hostname guac
 ###### yum install -y  epel-release
 ###### yum update -y
