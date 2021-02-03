@@ -1,6 +1,6 @@
 ### Week 1 Refection:
 * Everything is going much slower than I thought. On my local VMs I could copy and paste code. Now since I am on the Vcenter VMs I need to copy and write each command and config file by hand. Its starting to strain my eyes. Knowing my luck (and my disabilities), I will miss some small typo that will take me a while to find.
-* Well it happened, I messed up while eyeballing text.   
+* Well it happened, I messed up while eyeballing text. This typo is going to be a pain to find.    
 
 ### Week 2 Refection:
 * Everything is working now. Guacamole is up and running with a reverse proxy.
