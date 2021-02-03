@@ -1,3 +1,9 @@
 ### Sprint 1
+**Deliverable statement**
+- the first sprint I plan to recreate Guacamole on Vcenter VMs and to link a couple VMs onto an AD. Once I have the AD environment setup, I was going to start my research on learning how to implement/configure Guacamole and the AD to used LDAP for authentication. If there is time before the end of sprint 1 I plan to try to apply my reserch and implament LDAP  
 
-* The first sprint 
+**Objectives**
+- Recreate Guacamole on Vcenter VMs
+- set up AD, domain on a windows 10 server with Vyos firewall. 
+- start research on using LDAP to link Guacamole and AD
+- try to implement research and Guacamole and AD 
