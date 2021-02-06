@@ -3,7 +3,7 @@
 * Well it happened, I messed up while eyeballing text. This typo is going to be a pain to find.    
 
 ### Week 2 Refection:
-* Everything is working now. Guacamole is up and running with a reverse proxy.
+* Everything is working now. Guacamole is up and running with a reverse proxy. 
 
 ### Week 3 Refection:
 
