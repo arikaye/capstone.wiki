@@ -3,7 +3,10 @@
 * Well it happened, I messed up while eyeballing text. This typo is going to be a pain to find.    
 
 ### Week 2 Refection:
-* Everything is working now. Guacamole is up and running with a reverse proxy. 
+* Everything is working now. Guacamole is up and running with a reverse proxy.
+* Setup has been going a lot more slowly than would of liked simply because of all prerequisites required for AD, LDAP, and Guacamole to work together. I am worried that I will fall behind.
+* Finally managed to set up a AD and Vyos firewall. Now I need to make sure things are able to though the firewall and that includes guacamole and its connection types, I don't have any internet on the VMs and I need to to fix that.
+* Not sure what the issue is, But I can't seem to get access to the internet. Going to talk to Devin and ask for some assistance.   
 
 ### Week 3 Refection:
 
