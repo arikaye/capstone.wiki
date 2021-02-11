@@ -9,7 +9,7 @@
 * Not sure what the issue is, But I can't seem to get access to the internet. Going to talk to Devin and ask for some assistance.   
 
 ### Week 3 Refection:
-* Thanks to Devin, we were able to Fix my firewall and the VMs are all connected to the guac domain and have internet. 
+* Thanks to Devin, we were able to fix my firewall and the VMs are all connected to the guac domain and have internet. 
 * Devin has added the ability to create screenshots for the guacamole vm and the AD server. Truthfully, I didn't want to proceed with any kind of implementation until I had a screenshot in the likely event that something breaks.
 * There are a handful of different guides on how to put LDAP on Guacamole and link LDAP to AD, but they are all different from each other and are pretty vague or I don't understand their process. Fortunately I found one that goes step by step of the process with screenshots.  
 
