@@ -7,3 +7,11 @@
 - Set up AD, domain on a windows 10 server with Vyos firewall. 
 - Start research on using LDAP to link Guacamole and AD
 - Try to implement research and Guacamole and AD 
+
+**Progress**
+* Finished recreating Guacamole with reverse proxy
+* Firewall is made and AD is established and VMs linked
+* Researched LDAP and have found a suitable guide to implement in
+
+**To Do**
+* Implement LDAP in Guacamole and the AD. 
