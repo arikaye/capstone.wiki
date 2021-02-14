@@ -11,7 +11,8 @@
 ### Week 3 Refection:
 * Thanks to Devin, we were able to fix my firewall and the VMs are all connected to the guac domain and have internet. 
 * Devin has added the ability to create screenshots for the guacamole vm and the AD server. Truthfully, I didn't want to proceed with any kind of implementation until I had a screenshot in the likely event that something breaks.
-* There are a handful of different guides on how to put LDAP on Guacamole and link LDAP to AD, but they are all different from each other and are pretty vague or I don't understand their process. Fortunately I found one that goes step by step of the process with screenshots.  
+* There are a handful of different guides on how to put LDAP on Guacamole and link LDAP to AD, but they are all different from each other and are pretty vague or I don't understand their process. Fortunately I found one that goes step by step of the process with screenshots. 
+* well I got LDAP to work on Apache Guacamole, but at the same time not. I am able to log in to the guacamole webpage using accounts in the OS I created in the AD, but the guacamole user database is not being populated with names from the AD. According to the guide I found if I create a guacadmin user in the AD and log in with those credentials that account will be authenticated as a LDAP user and names from the AD will populate the database. well I tried logging that way and I didn't work. going to keep trying to figure out what the issue is. 
 
 
 ### Week 4 Refection:
