@@ -18,5 +18,8 @@
 
 * In the Accounts_Users OS, put in a few domain users with passwords.
 
+**Back on Guacamole VM**
 
+* Go to the guacamole.properties (cd /etc/guacamole/guacamole. properties)file and edit it to look like the image below.
+* ![image](https://user-images.githubusercontent.com/47860515/107885354-bd651e00-6ec7-11eb-8126-52dc74f4811c.png) 
 
