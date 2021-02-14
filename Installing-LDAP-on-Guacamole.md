@@ -16,10 +16,14 @@
 
 * In the Accounts_Service OS, Create a user called "ad_binder" with a password and make sure this user is part of the domain-admins group.
 
-* In the Accounts_Users OS, put in a few domain users with passwords.
+* In the Accounts_Users OS, put in a few domain users with passwords. however there needs to be a user name "guacadmin" here, and the password can be anything. 
 
 **Back on Guacamole VM**
 
-* Go to the guacamole.properties (cd /etc/guacamole/guacamole. properties)file and edit it to look like the image below.
-* ![image](https://user-images.githubusercontent.com/47860515/107885354-bd651e00-6ec7-11eb-8126-52dc74f4811c.png) 
+* Go to the guacamole.properties file (cd /etc/guacamole/guacamole. properties) and add all the lines edit it to look like the image below.
+* ![image](https://user-images.githubusercontent.com/47860515/107885354-bd651e00-6ec7-11eb-8126-52dc74f4811c.png)
+
+* Restart the Guacamole VM
+* Once restart is complete, open a web browser and go to the guacamole web page and log in via a account in the Accounts_Users OS created earlier. 
+ 
 
