@@ -16,6 +16,8 @@
 
 
 ### Week 4 Refection:
+* I figured out why I couldn't authenticate a LDAP user, apparently you can't use turn a account into a ldap account if you have previously logged into the account recorded on the database prior. So I create a new admin user on guacamole and one on the AD and logged into it with AD credentials first to create a LDAP user. 
+
 
 ### Week 5 Refection:
 
