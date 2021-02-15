@@ -29,7 +29,7 @@
 
 * Create a user with admin privileges on guacamole (give permition to everything)as guacadmin or another admin user. once done log out of guacamole, and do not log back in.
 * On AD create a user with the identical name as the user you created on guacamole but with a different password in the Account_Users OS.
-* (note: you can't do this with the guacadmin default user account)
+* (note: you can't do this with the guacadmin user account if you have logged in with it previously )
 * With this new user, login to guacamole using the password set on AD, that will authorize this user as a LDAP user, and then populate the users with every user in the Account_Users OS.
 
 
