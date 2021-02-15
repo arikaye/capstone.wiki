@@ -16,8 +16,7 @@
 
 * In the Accounts_Service OS, Create a user called "ad_binder" with a password and make sure this user is part of the domain-admins group.
 
-* In the Accounts_Users OS, put in a few domain users with passwords. however there needs to be a user name "guacadmin" here, and the password can be anything. 
-
+* In the Accounts_Users OS, put in a few domain users with passwords.
 **Back on Guacamole VM**
 
 * Go to the guacamole.properties file (cd /etc/guacamole/guacamole. properties) and add all the lines edit it to look like the image below.
@@ -26,4 +25,13 @@
 * Restart the Guacamole VM
 * Once restart is complete, open a web browser and go to the guacamole web page and log in via a account in the Accounts_Users OS created earlier. 
  
+**populating Guacamole with AD users**
+
+* Create a user with admin privileges on guacamole (give permition to everything)as guacadmin or another admin user. once done log out of guacamole, and do not log back in.
+* On AD create a user with the identical name as the user you created on guacamole but with a different password in the Account_Users OS.
+* (note: you can't do this with the guacadmin default user account)
+* With this new user, login to guacamole using the password set on AD, that will authorize this user as a LDAP user, and then populate the users with every user in the Account_Users OS.
+
+
+
 
