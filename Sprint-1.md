@@ -14,7 +14,7 @@
 * Researched LDAP and have found a suitable guide to implement it
 * Implement LDAP in Guacamole and the AD 
 
-**Progress**
+**In Progress**
 * Find a way to automate LDAP user permissions, and apply it.
 
 **To Do**
