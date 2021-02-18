@@ -37,7 +37,7 @@
 
 * First create a new security group called "guac-users", and put everyone in the Accounts_Users OU in it.
 * Then go to Group policy management and create a new group policy called "guac_users_GP" under your domain. 
-* Right click the new policy and select Edit, then navigate to “Computer Configuration”=>“Policies”=> “Windows Settings”=>Security Settings” and then right click “Restricted Groups” and select “Add Group”. 
+* Right click the new policy and select Edit, then navigate to “Computer Configuration” -> “Policies” -> “Windows Settings” -> "Security Settings” and then right click “Restricted Groups” and select “Add Group”. 
 * Now select the guac_users group that was just made. 
 * Assign the group as a member of the Remote Desktop Users group.
 * Press Apply and everything should be all set.  
