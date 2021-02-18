@@ -32,6 +32,14 @@
 * (note: you can't do this with the guacadmin user account if you have logged in with it previously )
 * With this new user, login to guacamole using the password set on AD, that will authorize this user as a LDAP user, and then populate the users with every user in the Account_Users OS.
 
+**Setting up the group policy**
+* To allow for users to connect to other windows VMs, users  need to be part of the Remote Desktop users group. The easiest way to do that is with a group policy.
 
+* First create a new security group called "guac-users", and put everyone in the Accounts_Users OU in it.
+* Then go to Group policy management and create a new group policy called "guac_users_GP" under your domain. 
+* Right click the new policy and select Edit, then navigate to “Computer Configuration”=>“Policies”=> “Windows Settings”=>Security Settings” and then right click “Restricted Groups” and select “Add Group”. 
+* Now select the guac_users group that was just made. 
+* Assign the group as a member of the Remote Desktop Users group.
+* Press Apply and everything should be all set.  
 
 
