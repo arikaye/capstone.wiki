@@ -16,8 +16,10 @@
 
 
 ### Week 4 Refection:
-* I figured out why I couldn't authenticate a LDAP user, apparently you can't use turn a account into a ldap account if you have previously logged into the account recorded on the database prior. So I create a new admin user on guacamole and one on the AD and logged into it with AD credentials first to create a LDAP user. 
-
+* I figured out why I couldn't authenticate a LDAP user, apparently you can't use turn a account into a ldap account if you have previously logged into the account recorded on the database prior. So I create a new admin user on guacamole and one on the AD and logged into it with AD credentials first to create a LDAP user.
+* I have successfully created and applied the new group policy. Its funny, back when I first learned how to setup a group policy, it was the hardest thing. Now I did it no sweat, but I had a guide to help with the setup so maybe I'll practice more with GPs later.
+* I have reported to Devin and he is happy with progress, now he wants we to build on top of what I did with LDAP, and find a way to Automate LDAP user permissions.
+* This is going to be a bit harder than I thought. After a bit of research, I found out that there is no command or configuration that will allow the auto distributions of user permissions for LDAP users. But I think I may of come up with a work around. There is a way to automate assigning LDAP users to groups. If an LDAP admin user creates groups with permissions, then all users assigned to that group will have the same permissions as the group. not sure if it will work but I can try.    
 
 ### Week 5 Refection:
 
