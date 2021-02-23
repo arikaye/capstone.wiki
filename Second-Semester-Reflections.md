@@ -22,6 +22,8 @@
 * This is going to be a bit harder than I thought. After a bit of research, I found out that there is no command or configuration that will allow the auto distributions of user permissions for LDAP users. But I think I may of come up with a work around. There is a way to automate assigning LDAP users to groups. If an LDAP admin user creates groups with permissions, then all users assigned to that group will have the same permissions as the group. not sure if it will work but I can try.    
 
 ### Week 5 Refection:
+* turns out I was wrong, apparently the configuration LDAP code I found was not for Groups in Guacamole but for groups in the AD. So now I need to find another way to automate user permissions.
+* I've hit a roadblock. I've been going through the MariaDB and apparently there are no LDAP records at all stored there. If there are no user records stored their then it would make VM assignment automation imposable. 
 
 ### Week 6 Refection:
 
