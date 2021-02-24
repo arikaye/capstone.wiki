@@ -22,8 +22,12 @@
 * This is going to be a bit harder than I thought. After a bit of research, I found out that there is no command or configuration that will allow the auto distributions of user permissions for LDAP users. But I think I may of come up with a work around. There is a way to automate assigning LDAP users to groups. If an LDAP admin user creates groups with permissions, then all users assigned to that group will have the same permissions as the group. not sure if it will work but I can try.    
 
 ### Week 5 Refection:
-* turns out I was wrong, apparently the configuration LDAP code I found was not for Groups in Guacamole but for groups in the AD. So now I need to find another way to automate user permissions.
-* I've hit a roadblock. I've been going through the MariaDB and apparently there are no LDAP records at all stored there. If there are no user records stored their then it would make VM assignment automation imposable. 
+* Turns out I was wrong, apparently the configuration LDAP code I found was not for Groups in Guacamole but for groups in the AD. So now I need to find another way to automate user permissions.
+* I've hit a roadblock. I've been going through the MariaDB and apparently there are no LDAP records at all stored there. If there are no user records stored their then it would make VM assignment automation imposable.
+* I have found a MYSQL configuration setting that allows for LDAP users to have a profile automatically created in the MariaDB. Now that I can populate the database with user accounts, I need to find a way to automate permissions and hopefully VMs
+* after reading about how connection data is stored, I'm not sure if it is possible to automate VM assignment. Connection data is not stored under a user but under a group. Unless a user were to create a connection on their own connection, automating would be difficult as the database will not be able to assign who has access as no user data will be available in the group assigned to the connection.
+* Apparently the connection connection data is stored into pieces. from what I can see, basic connection data, connection parameters, connection group, connection permissions, and connection group permissions all have a piece of the connection data.
+* any and all data from within the database is based on numbers, a user with user-id#1 will have any and all data and permissions associated with user-id#1. when looking at the entity-ids, there is no particular order/pattern that I can recognize for database organization.     
 
 ### Week 6 Refection:
 
