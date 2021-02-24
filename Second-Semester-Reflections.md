@@ -1,27 +1,27 @@
-### Week 1 Refection:
+### Week 1 Reflection:
 * Everything is going much slower than I thought. On my local VMs I could copy and paste code. Now since I am on the Vcenter VMs I need to copy and write each command and config file by hand. Its starting to strain my eyes. Knowing my luck (and my disabilities), I will miss some small typo that will take me a while to find.
 * Well it happened, I messed up while eyeballing text. This typo is going to be a pain to find.    
 
-### Week 2 Refection:
+### Week 2 Reflection:
 * Everything is working now. Guacamole is up and running with a reverse proxy.
 * Setup has been going a lot more slowly than would of liked simply because of all prerequisites required for AD, LDAP, and Guacamole to work together. I am worried that I will fall behind.
 * Finally managed to set up a AD and Vyos firewall, in addition I installed the required features for LDAP on the AD server(not going to go though the set up wizard yet until I know how it works.). I realized that I messed up when creating my network and almost had to start the AD process all over. Now I need to make sure things are able to though the firewall and that includes guacamole and its connection types, I don't have any internet on the VMs and I need to to fix that.
 * Not sure what the issue is, But I can't seem to get access to the internet. Going to talk to Devin and ask for some assistance.   
 
-### Week 3 Refection:
+### Week 3 Reflection:
 * Thanks to Devin, we were able to fix my firewall and the VMs are all connected to the guac domain and have internet. 
 * Devin has added the ability to create screenshots for the guacamole vm and the AD server. Truthfully, I didn't want to proceed with any kind of implementation until I had a screenshot in the likely event that something breaks.
 * There are a handful of different guides on how to put LDAP on Guacamole and link LDAP to AD, but they are all different from each other and are pretty vague or I don't understand their process. Fortunately I found one that goes step by step of the process with screenshots. 
 * well I got LDAP to work on Apache Guacamole, but at the same time not. I am able to log in to the guacamole webpage using accounts in the OS I created in the AD, but the guacamole user database is not being populated with names from the AD. According to the guide I found if I create a guacadmin user in the AD and log in with those credentials that account will be authenticated as a LDAP user and names from the AD will populate the database. well I tried logging that way and I didn't work. going to keep trying to figure out what the issue is. 
 
 
-### Week 4 Refection:
+### Week 4 Reflection:
 * I figured out why I couldn't authenticate a LDAP user, apparently you can't use turn a account into a ldap account if you have previously logged into the account recorded on the database prior. So I create a new admin user on guacamole and one on the AD and logged into it with AD credentials first to create a LDAP user.
 * I have successfully created and applied the new group policy. Its funny, back when I first learned how to setup a group policy, it was the hardest thing. Now I did it no sweat, but I had a guide to help with the setup so maybe I'll practice more with GPs later.
 * I have reported to Devin and he is happy with progress, now he wants we to build on top of what I did with LDAP, and find a way to Automate LDAP user permissions.
 * This is going to be a bit harder than I thought. After a bit of research, I found out that there is no command or configuration that will allow the auto distributions of user permissions for LDAP users. But I think I may of come up with a work around. There is a way to automate assigning LDAP users to groups. If an LDAP admin user creates groups with permissions, then all users assigned to that group will have the same permissions as the group. not sure if it will work but I can try.    
 
-### Week 5 Refection:
+### Week 5 Reflection:
 * Turns out I was wrong, apparently the configuration LDAP code I found was not for Groups in Guacamole but for groups in the AD. So now I need to find another way to automate user permissions.
 * I've hit a roadblock. I've been going through the MariaDB and apparently there are no LDAP records at all stored there. If there are no user records stored their then it would make VM assignment automation imposable.
 * I have found a MYSQL configuration setting that allows for LDAP users to have a profile automatically created in the MariaDB. Now that I can populate the database with user accounts, I need to find a way to automate permissions and hopefully VMs
@@ -29,20 +29,20 @@
 * Apparently the connection connection data is stored into pieces. from what I can see, basic connection data, connection parameters, connection group, connection permissions, and connection group permissions all have a piece of the connection data.
 * any and all data from within the database is based on numbers, a user with user-id#1 will have any and all data and permissions associated with user-id#1. when looking at the entity-ids, there is no particular order/pattern that I can recognize for database organization.     
 
-### Week 6 Refection:
+### Week 6 Reflection:
 
-### Week 7 Refection:
+### Week 7 Reflection:
 
-### Week 8 Refection:
+### Week 8 Reflection:
 
-### Week 9 Refection:
+### Week 9 Reflection:
 
-### Week 10 Refection:
+### Week 10 Reflection:
 
-### Week 11 Refection:
+### Week 11 Reflection:
 
-### Week 12 Refection:
+### Week 12 Reflection:
 
-### Week 13 Refection:
+### Week 13 Reflection:
 
-### Week 14 Refection:
+### Week 14 Reflection:
