@@ -24,10 +24,10 @@
 ### Week 5 Reflection:
 * Turns out I was wrong, apparently the configuration LDAP code I found was not for Groups in Guacamole but for groups in the AD. So now I need to find another way to automate user permissions.
 * I've hit a roadblock. I've been going through the MariaDB and apparently there are no LDAP records at all stored there. If there are no user records stored their then it would make VM assignment automation imposable.
-* I have found a MYSQL configuration setting that allows for LDAP users to have a profile automatically created in the MariaDB. Now that I can populate the database with user accounts, I need to find a way to automate permissions and hopefully VMs
+* I have found a MYSQL configuration setting that allows for LDAP users to have a profile automatically created in the MariaDB. Now that I can populate the database with user accounts when something with the account has been done, I need to find a way to automate permissions and hopefully VMs
 * after reading about how connection data is stored, I'm not sure if it is possible to automate VM assignment. Connection data is not stored under a user but under a group. Unless a user were to create a connection on their own connection, automating would be difficult as the database will not be able to assign who has access as no user data will be available in the group assigned to the connection.
 * Apparently the connection connection data is stored into pieces. from what I can see, basic connection data, connection parameters, connection group, connection permissions, and connection group permissions all have a piece of the connection data.
-* any and all data from within the database is based on numbers, a user with user-id#1 will have any and all data and permissions associated with user-id#1. when looking at the entity-ids, there is no particular order/pattern that I can recognize for database organization.     
+* Any and all data from within the database is based on numbers, a user with user-id#1 will have any and all data and permissions associated with user-id#1. when looking at the entity-ids, there is no particular order/pattern that I can recognize for database organization.     
 
 ### Week 6 Reflection:
 
