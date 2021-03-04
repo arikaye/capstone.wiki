@@ -30,6 +30,9 @@
 * Any and all data from within the database is based on numbers, a user with user-id#1 will have any and all data and permissions associated with user-id#1. when looking at the entity-ids, there is no particular order/pattern that I can recognize for database organization.     
 
 ### Week 6 Reflection:
+* Well I met with Devin and he deemed Guacamole was not what he was looking for. He wanted me to record a video about my experience with guacamole discussing strengths, weaknesses, etc.
+* Devin would like me to do some research on four different alternatives for sprint 2: MeshCentral, Myrtille, Remotely, NoVNC. 
+* Devin also said that for sprint 3, he would like me to pick 2 of the programs he listed and try to build them on VMs. I don't know if I can do all of this work, it seems like a huge undertaking in this short amount of time and judging by how long it took me to figure out how to get guacamole installed, but I can try.
 
 ### Week 7 Reflection:
 
