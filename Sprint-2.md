@@ -6,6 +6,6 @@
 
 * He has also asked me to do research on 4 different programs and pick 2 of them for implementation: MeshCentral, Myrtille, Remotely, NoVNC
 
-Goal: The of sprint 2 now is to create a recording of my experience with Apache Guacamole and conduct research on the 4 programs provided by Devin. While conducting research, there are two key factors that we are looking for: Implantation and the ability to be automated.    
+Goal: The goal of sprint 2 now is to create a recording of my experience with Apache Guacamole and conduct research on the 4 programs provided by Devin. While conducting research, there are two key factors that we are looking for: Implantation and the ability to be automated.    
 
   
