@@ -33,6 +33,7 @@
 * Well I met with Devin and he deemed Guacamole was not what he was looking for. He wanted me to record a video about my experience with guacamole discussing strengths, weaknesses, etc.
 * Devin would like me to do some research on four different alternatives for sprint 2: MeshCentral, Myrtille, Remotely, NoVNC. 
 * Devin also said that for sprint 3, he would like me to pick 2 of the programs he listed and try to build them on VMs. I don't know if I can do all of this work, it seems like a huge undertaking in this short amount of time and judging by how long it took me to figure out how to get guacamole installed, but I can try.
+* after researching both MeshCentral and Myrtille, I think that MeshCentral might have the capabilities that we are looking for by use of other means than automating with ansible code. Myrtille on the other hand I don't think it is what we are after as I can't find any kind of documentation or blog post regarding automation. 
 
 ### Week 7 Reflection:
 
