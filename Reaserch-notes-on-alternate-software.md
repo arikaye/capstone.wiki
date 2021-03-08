@@ -20,7 +20,6 @@
 ### NoVNC
 * NoVNC seems to be the simplest to install and it can be put on windows or Ubuntu. It apparently act like apache guacamole as most of the configuration setting are done by from a web browser.
 * NoVNC might be able to have automation capabilities, from reading some discussion pages, users are tying to allow multiple users to run through NoVNC, Though the thing that still puzzles me is that NoVNC dose not need a database to operate. If NoVNC can be automated, we need to figure out where data is being saved.
-  
 * [NoVNC Documentation](https://github.com/novnc/noVNC)
 * [NoVNC Installation](https://quickbox.io/knowledge-base/how-to-install-use-novnc/)
 * [NoVNC user automation blog post 1](https://github.com/novnc/websockify/issues/297)
