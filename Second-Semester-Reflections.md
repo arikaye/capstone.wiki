@@ -36,6 +36,8 @@
 * after researching both MeshCentral and Myrtille, I think that MeshCentral might have the capabilities that we are looking for by use of other means than automating with ansible code. Myrtille on the other hand I don't think it is what we are after as I can't find any kind of documentation or blog post regarding automation. 
 
 ### Week 7 Reflection:
+* Remotely Dose not seem like it is quite what we want, However NoVNC on the other hand might be what we want in a way. from what I have seen, it isn't a web server, but rather an application that can be use to login to other computers on the same network.
+* When recording my wrap-up video for Guacamole there were points where I was bumbling about, but still I feel like I covered all my basis in the video in terms of its strengths and weaknesses and my overall outlook of it.  
 
 ### Week 8 Reflection:
 
