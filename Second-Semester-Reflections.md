@@ -40,6 +40,7 @@
 * When recording my wrap-up video for Guacamole there were points where I was bumbling about, but still I feel like I covered all my basis in the video in terms of its strengths and weaknesses and my overall outlook of it.  
 
 ### Week 8 Reflection:
+* Been doing some additional research on the basic relationship between mass automation and Remote access applications. I have noticed a trend where a lot of these application don't have the ability to be automated at all and those that seem to be able to be automated can be automated internal rather than external code. It would seem that many do not support mass automation because they are designed to be as manual as possible because of security. My theory is that these applications are made to be manual because they want accounts to be fully managed by an admin. If these applications did have the ability to be automated remotely from a script like ansible code, it provides hackers a unnoticeable method for getting in as a admin will not be able to know if an account has been added or not, or if any permissions were changed. The purpose of these applications is to provide a user access to a remote computer, which would be devastating if hackers were given a method to directly remote into a computer, so I understand if remote access applications providers want these to be as manual and free from outside configuring as possible.           
 
 ### Week 9 Reflection:
 
