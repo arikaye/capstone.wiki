@@ -44,6 +44,8 @@
 * I feel like I am putting up roadblocks unintentionally. I don't know how else to put it but it feels like these Remote access applications were not meant to do the the things or have the abilities that meet Devin's goals for their use.              
 
 ### Week 9 Reflection:
+* The install set up of Meshcenteral was very easy. The wizard tool did everything.
+* The drawback back is using Meshcentral. console is very confusing and you will need to install a Meshcentral client first or send a invite. but the strange thing is when I try to add another device, it will not show up on Meshcentral. I need to do some more research on how to use/navigate Meshcentral.
 
 ### Week 10 Reflection:
 
