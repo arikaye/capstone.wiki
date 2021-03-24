@@ -1,0 +1,23 @@
+### Installing Meshcentral
+**Prerequisites**
+* Have a active windows VM with access to the internet
+* Join the windows VM to a domain. 
+
+**Installation**
+* On the a Windows VM, Access the MeshCentral installation pdf and use the link on it to download the Meshcentral instillation tool.
+* https://info.meshcentral.com/downloads/MeshCentral2/MeshCentral2InstallGuide.pdf
+* Input all the information need to complete installation.
+* Do not press finish when the installer tool is done.
+
+**Creating a Admin-User in Meshcentral**
+* When the installer tool is finished installing Meshcentral go to the link provided by it. This will bring you to the MeshCentral login page.
+* Press create account (this account will be the automatically made a admin account but it only works once)
+* Once an account have been created you will be brought to the meshcentral dashboard.
+
+**accessing the webpage**
+* The Meshcentral web page can be accessed from other computers on the domain by going to the VM's IP address (http://10.0.20.13).
+
+
+
+
+  
