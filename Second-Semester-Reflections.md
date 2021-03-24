@@ -46,6 +46,7 @@
 ### Week 9 Reflection:
 * The install set up of Meshcenteral was very easy. The wizard tool did everything.
 * The drawback back is using Meshcentral. console is very confusing and you will need to install a Meshcentral client first or send a invite. but the strange thing is when I try to add another device, it will not show up on Meshcentral. I need to do some more research on how to use/navigate Meshcentral.
+* Never mind, the other VM I tried to add earlier came though, apparently it takes some time for the entry to appear on the web browser.  
 
 ### Week 10 Reflection:
 
