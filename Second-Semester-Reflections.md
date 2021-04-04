@@ -49,6 +49,8 @@
 * Never mind, the other VM I tried to add earlier came though, apparently it takes some time for the entry to appear on the web browser.  
 
 ### Week 10 Reflection:
+* Figuring out how to get the a meshcentral agent onto the centos 7 VM wasn't to hard, the hard part is actually doing it. The wget command for the agent is too long to copy over by hand and the only way I am seeing it is from the agent creator.
+* The MeshCtrl node was more difficult to find than anything else. When researching it online there was almost no mention of it or how to get to it from the command prompt, the only piece of information that I was able to find was a MeshCtrl user guide which only explained the command to run it and not the directory it was under to do so. Because of this I had to scan the the hard drive through file manager to find where this was being kept. after I knew where it was running it was much more successful.   
 
 ### Week 11 Reflection:
 
