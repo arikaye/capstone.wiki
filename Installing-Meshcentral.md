@@ -20,13 +20,7 @@
 **setting up agents**
 * in order to add a computer for mesh central to manage a computer an agent must be installed on the computer.
 * On computers with guis can login to the website and manually download an agent, after some time a entry will appear on the meshcental webpage
-* For command-line computers they need to enter a specific wget command which is provided when setting up a new agent on the web-browser(the binary option). to easily copy over the command, it may be best to shh from a computer that can access the web-browser to the target computer and copy-paste the command. 
-* After you download the agent that you need to chmod the file
-###### chmod 755 meshagent
-* then once that is done you need to install the agent
-###### ./meshagent -install
-* now you can connect to meshcentral 
-###### ./meshagent -connect
+* For command-line computers they need to enter a specific wget command which is provided when setting up a new agent on the web-browser (do not use the binary option). To easily copy over the command, it may be best to shh from a computer that can access the web-browser to the target computer and copy-paste the command. 
 
  
 
