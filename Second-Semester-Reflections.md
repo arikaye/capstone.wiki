@@ -55,6 +55,7 @@
 ### Week 11 Reflection:
 * Turns out I am an idiot, I was trying so hard to figure out a way to send the wget command to the centos VM that I didn't think of the obvious. I sshed from the workstation to the centos VM and copy-pasted the command.
 * While I managed to get the agent installed on the centOS vm, it will not appear on the MeshCentral web browser. I don't know why it isn't registering and to make matters worse I can't seem to find any useful or even relevant sources about how to fix this problem. The only source I found that is close to this issue, is a github blog post about entries for MAC computers not appearing. while this might not the ideal page (given the different OS and there operations), it might give me a hint.
+* I tried to have a meeting with Devin, but he never showed up to it. 
 
 ### Week 12 Reflection:
 
