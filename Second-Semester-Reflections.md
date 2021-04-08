@@ -53,6 +53,7 @@
 * The MeshCtrl node was more difficult to find than anything else. When researching it online there was almost no mention of it or how to get to it from the command prompt, the only piece of information that I was able to find was a MeshCtrl user guide which only explained the command to run it and not the directory it was under to do so. Because of this I had to scan the the hard drive through file manager to find where this was being kept. after I knew where it was running it was much more successful.   
 
 ### Week 11 Reflection:
+* Turns out I am an idiot, I was trying so hard to figure out a way to send the wget command to the centos VM that I didn't think of the obvious. I sshed from the workstation to the centos VM and copy-pasted the command.
 
 ### Week 12 Reflection:
 
