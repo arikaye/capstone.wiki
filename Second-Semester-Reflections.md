@@ -59,6 +59,9 @@
 * Finally had a meeting with Devin after a brief demo of Meshctrl and the issue with the centOS vm, We have decided to investigate Meshcentral. If meshcentral is no longer being worked on by the developer then we are going to stop Meshcentral and investigate NoVNC.  
 
 ### Week 12 Reflection:
+* After some reaserch it terns out that Meshcentral is still getting updates by the developer however the developer is currently working on Meshcentral-2. Meshcentral 2 is currently in beta testing and the developers made it available for download so the public can report issues for the development team to fix. I emailed Devin about this and he said to continue using Meshcentral. I am not so sure if it is worth it for us to continue with using Meshcentral as is it unclear what will happen once Mecscentral2 is released.
+* I managed to fix the issue on the centOS VM. the quac vm is now visible on the Meshcentral webrowser. Now another issue has popped up while the entry is there on the webrowser, I can't do anything. this is a pain and it doesn't help that there is very little documentation for Meshcentral. 
+
 
 ### Week 13 Reflection:
 
