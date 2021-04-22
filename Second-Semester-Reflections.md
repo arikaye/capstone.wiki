@@ -63,7 +63,7 @@
 * I managed to fix the issue on the centOS VM. the quac vm is now visible on the Meshcentral we browser. Now another issue has popped up while the entry is there on the web browser, I can't do anything. this is a pain and it doesn't help that there is very little documentation for Meshcentral. I'm getting most of my information from github issue posts. 
 * I am honestly starting to think that it might not be a a good idea at all. with the lack of documentation, the development of Meshcentral-2, and Meshcentral over all feels unstable and not made that well (at least compared to Apache Guacamole). I know it has everything that Devin is looking for but I still don't know if it is worth using inspite of these aspects of it.
 
-
 ### Week 13 Reflection:
+* When I put the agent on the Xubuntu VM there were no issues at all. The VM appeared instantly on the Meshenteral web page and I was able to RDP into it. I still don't know what went wrong with the centOS VM but this linux box worked fine. I know from several posts that Meshcentral supports terminal based machines so why it is having such a hard time with centOS. 
 
 ### Week 14 Reflection:
