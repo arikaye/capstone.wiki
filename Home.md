@@ -37,7 +37,7 @@
 
 [Installing MeshCentral](https://github.com/arikaye/capstone/wiki/Installing-Meshcentral)
 
-[Using MeshCentral](https://github.com/arikaye/capstone/wiki/Using-Meshctrl)
+[Using Meshctrl](https://github.com/arikaye/capstone/wiki/Using-Meshctrl)
 
 ## Resources
 
