@@ -4,8 +4,8 @@
 * Join the windows VM to a domain. 
 
 **Installation**
-* On the a Windows VM, Access the MeshCentral installation pdf and use the link on it to download the Meshcentral instillation tool.
-* https://info.meshcentral.com/downloads/MeshCentral2/MeshCentral2InstallGuide.pdf
+* On the a Windows VM, Access the MeshCentral website and pick the installation you want and use the link on it to download the Meshcentral instillation tool.
+* https://www.meshcommander.com/meshcentral2
 * Input all the information need to complete installation.
 * Do not press finish when the installer tool is done.
 
