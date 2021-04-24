@@ -13,3 +13,7 @@
 |  | Note: the link for CentOS: Apache Guacamole – Remote Desktop Gateway dose not work and attempts to copy the link gose to a 502 error. googling the blog site is the only way to the site. [this search link might help](https://duckduckgo.com/?q=how+to+put+apache+quacamole+on+ports+80+and+443&t=chromentp&atb=v189-1&ia=web&iai=r1-1&page=1&adx=prdsdc&sexp=%7B%22relsexp%22%3A%22b%22%2C%22prodexp%22%3A%22b%22%2C%22prdsdexp%22%3A%22c%22%2C%22biaexp%22%3A%22b%22%2C%22direxp%22%3A%22b%22%7D)
 |[5](references#5)|[Whitney, T. (2019, August 12). Configuring Apache Guacamole with LDAP and 2FA](https://traviswhitney.com/2019/08/21/configuring-apache-guacamole-with-ldap-and-2fa/)
 |  | Used for setting up LDAP on guacamole.
+| [6](references#6)|[MeshCentral open software projects](https://www.meshcommander.com/meshcentral2)| 
+|  |[Ylian Saint-Hilaire (2019, July 5).Meshctrl](https://info.meshcentral.com/downloads/MeshCentral2/MeshCtrlUsersGuide-0.0.1.pdf)|
+|  | [Anderson, L. (2018).Introduction to Meshcentral](https://docplayer.net/26863613-Introduction-to-meshcentral.html)
+|  |helpful for the implementation of Meshcentral and operations of Meshctrl.
