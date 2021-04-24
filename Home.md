@@ -42,6 +42,7 @@
 ## Resources
 
 [work cited](https://github.com/arikaye/capstone/wiki/References)
+
 [Research on alternative software](https://github.com/arikaye/capstone/wiki/Reaserch-notes-on-alternate-software)
 
 ### Refection notes
