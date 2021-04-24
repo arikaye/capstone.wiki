@@ -3,8 +3,8 @@
 ### MeshCentral
 * The Installation process is relatively straight forward utilizing a setup wizard when being installed on a Windows OS, and it can be installed on ubuntu.
 * Automation is another story. It is possible to import data directly into the database, however whenever you do so it will replace the data on the database, not add to it. Another possible form of automation is the creation of automated tasks formed within MeshCentral, using Meshctrl an administrator can automatically Create and remove user accounts, automate the creation of device groups and get information on existing device states to feed this data into other software.
-* [MeshCentral User Guide](https://info.meshcentral.com/downloads/MeshCentral2/MeshCentral2UserGuide-0.2.9.pdf)
-* [MeshCentral Installation Guide](https://info.meshcentral.com/downloads/MeshCentral2/MeshCentral2InstallGuide.pdf)
+* [MeshCentral User Guide](https://docplayer.net/26863613-Introduction-to-meshcentral.html)
+* [MeshCentral Installation](https://www.meshcommander.com/meshcentral2)
 * [MeshCentral Meshctrl automation reference](https://meshcentral2.blogspot.com/2019/08/meshcentral2-meshctrl-windows-services.html)   
 
 ### Myrtille
