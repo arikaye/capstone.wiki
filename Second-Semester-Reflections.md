@@ -64,6 +64,8 @@
 * I am honestly starting to think that it might not be a a good idea at all. with the lack of documentation, the development of Meshcentral-2, and Meshcentral over all feels unstable and not made that well (at least compared to Apache Guacamole). I know it has everything that Devin is looking for but I still don't know if it is worth using inspite of these aspects of it.
 
 ### Week 13 Reflection:
-* When I put the agent on the Xubuntu VM there were no issues at all. The VM appeared instantly on the Meshenteral web page and I was able to RDP into it. I still don't know what went wrong with the centOS VM but this linux box worked fine. I know from several posts that Meshcentral supports terminal based machines so why it is having such a hard time with centOS. 
+* When I put the agent on the Xubuntu VM there were no issues at all. The VM appeared instantly on the Meshenteral web page and I was able to RDP into it. I still don't know what went wrong with the centOS VM but this linux box worked fine. I know from several posts that Meshcentral supports terminal based machines so why it is having such a hard time with centOS. It could be that something I put on there previously from working on guacamole is blocking it somehow.
+* While looking for documents regarding Meshcentral I am finding a lot more for meshcentral-2 than Meshcentral. Even pages that say Meshcentral lead to something about Meshcentral-2. this could mean that A. the functionality/operations is the same between the two, B. Meshcentral is going to be replaced completely with Meshcentral-2, or C. there is less documentation than I thought on Meshcentral.  
+* With the current state of Meshcentral (Lack of documentation, Meshcentral-2, etc...), I feel like Meshcentral is worth taking a look at at another point in the near future, specifically when meshcentral-2 is out of beta. With the development team working on Meshcentral-2, they may be trying to fix aspects that were in Meshcentral, and that might clear up some of the issues I ran into while testing Meshcentral.
 
-### Week 14 Reflection:
+### Week 14 Reflection: 
