@@ -19,7 +19,9 @@
 
 **setting up agents**
 * in order to add a computer for mesh central to manage a computer an agent must be installed on the computer.
-* On computers with guis can login to the website and manually download an agent, after some time a entry will appear on the meshcental webpage showing information related to the computer. 
+* On computers with guis (specifically windows) can login to the website and manually download an agent, after some time a entry will appear on the meshcental webpage showing information related to the computer. 
+
+* On linux based VM, acquiring the agent is a bit different. On a VM like an Xubuntu VM, a user can log on and acquire the unique "Wget" command in the create agent wizard linux option. (avoid the Linux Binary option as it is a manual installation of the agent where the other is the complete package)
 
  
 
