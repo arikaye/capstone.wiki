@@ -33,7 +33,7 @@
 ## MeshCentral
 * After Apache Guacamole was deemed unusable, the project shifted to locating an application similar to apache guacamole that can meet two specific criteria: 1. Be able to connect to a Active Directory, and 2.Be capable of automation. The result of the search was finding "MeshCentral". Like Apache Guacamole, MeshCentral is a free open source software that allows remote connection to other computers and VMs. However unlike Apache Guacamole, MeshCentral has the potential to be automated through its command line tool: Meshctrl. unfortunately, MeshCentral came with its own set of problems. For one thing, The development team is currently working on MeshCentral-2, and it is currently unclear what will happen to MeshCentral once MeshCentral-2 is fully released. Another thing is that MeshCentral seems unstable, there isn't much documentation outside of the official PDF guides, and is not as well built as Guacamole . Putting that aside, MeshCentral meets all the criteria that we are looking for.    
 
-### Guides
+### Setup Guides
 
 [Installing MeshCentral](https://github.com/arikaye/capstone/wiki/Installing-Meshcentral)
 
