@@ -14,7 +14,7 @@
 
 [Implementation Dependencies](https://github.com/arikaye/capstone/wiki/Implementation-Dependencies)
 
-### Setup guides
+### Setup Guides
 
 [setting up apache guacamole](https://github.com/arikaye/capstone/wiki/setting-up-apache-guacamole-on-centos7-minimal-VM)
 
